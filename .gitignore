@@ -18,6 +18,11 @@ Thumbs.db
 
 # Ficheros generados por los notebooks
 *filtros.csv
+02-machine-learning/ejercicios/datasets/
+02-machine-learning/ejercicios/images/
+02-machine-learning/ejercicios/*.jpg
+02-machine-learning/ejercicios/*.dot
+02-machine-learning/ejercicios/*.png
 
 # Material que no se publica (enunciados originales de actividades)
 *enunciado*.pdf
