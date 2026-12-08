@@ -1,0 +1,21 @@
+digraph Tree {
+node [shape=box, style="filled, rounded", color="black", fontname="helvetica"] ;
+edge [fontname="helvetica"] ;
+0 [label="Na_to_K <= 14615.5\ngini = 0.678\nsamples = 150\nvalue = [17, 12, 11, 37, 73]\nclass = drugY", fillcolor="#f7c0eb"] ;
+1 [label="BP <= 1.5\ngini = 0.71\nsamples = 82\nvalue = [17, 12, 11, 37, 5]\nclass = drugX", fillcolor="#c3c2f7"] ;
+0 -> 1 [labeldistance=2.5, labelangle=45, headlabel="True"] ;
+2 [label="Cholesterol <= 0.5\ngini = 0.443\nsamples = 52\nvalue = [0, 0, 11, 37, 4]\nclass = drugX", fillcolor="#8381ef"] ;
+1 -> 2 ;
+3 [label="gini = 0.133\nsamples = 28\nvalue = [0, 0, 0, 26, 2]\nclass = drugX", fillcolor="#4b48e7"] ;
+2 -> 3 ;
+4 [label="gini = 0.573\nsamples = 24\nvalue = [0, 0, 11, 11, 2]\nclass = drugC", fillcolor="#ffffff"] ;
+2 -> 4 ;
+5 [label="Age <= 50.5\ngini = 0.518\nsamples = 30\nvalue = [17, 12, 0, 0, 1]\nclass = drugA", fillcolor="#f8dcc8"] ;
+1 -> 5 ;
+6 [label="gini = 0.105\nsamples = 18\nvalue = [17, 0, 0, 0, 1]\nclass = drugA", fillcolor="#e78845"] ;
+5 -> 6 ;
+7 [label="gini = 0.0\nsamples = 12\nvalue = [0, 12, 0, 0, 0]\nclass = drugB", fillcolor="#7be539"] ;
+5 -> 7 ;
+8 [label="gini = 0.0\nsamples = 68\nvalue = [0, 0, 0, 0, 68]\nclass = drugY", fillcolor="#e539c0"] ;
+0 -> 8 [labeldistance=2.5, labelangle=-45, headlabel="False"] ;
+}
