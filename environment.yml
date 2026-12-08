@@ -1,0 +1,17 @@
+name: python-machine-learning
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - plotnine
+  - scikit-learn
+  - statsmodels
+  - sympy
+  - tabulate
+  - python-graphviz
+  - openpyxl
+  - ipykernel
